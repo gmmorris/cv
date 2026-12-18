@@ -208,6 +208,7 @@ h2 {
 #experience h2,
 #earlier h2,
 #toolset h2,
+#writing h2,
 .columns h2 {
 	padding-bottom: 0.4rem;
 	border-bottom: 1px solid var(--rule);
@@ -494,6 +495,10 @@ a.quiet {
 		transition: opacity 120ms ease, transform 120ms ease;
 	}
 
+	.cv a[href^="https://gidi.io/categories/"]:not(.contact a)::before {
+		content: "Browse the series on gidi.io";
+	}
+
 	.cv a[href^="https://gidi.io/"]:not(.contact a):hover::before,
 	.cv a[href^="https://gidi.io/"]:not(.contact a):focus-visible::before {
 		opacity: 1;
@@ -631,6 +636,7 @@ a.quiet {
 	#experience h2,
 	#earlier h2,
 	#toolset h2,
+	#writing h2,
 	.columns h2 {
 		padding-bottom: 1.2mm;
 	}
@@ -686,6 +692,7 @@ a.quiet {
 	}
 
 	#toolset,
+	#writing,
 	.columns {
 		break-inside: avoid;
 	}
